@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Phetsarath OT;
+}
+.header h2 {
+    text-align: center;
+    color: #fff;
+}
+input {
+    width: 100%;
+}
+.container {
+    border-radius: 12px;
+    background-color: blue;
+    width: 225Px;
+    height: auto;
+    margin-top: 10rem;
+    margin-left: 20rem;
+}
+.container, .form {
+    padding: 10px;
+    & .username {
+        border-radius: 5px;
+        padding: 0.5rem;
+    }
+    & .email {
+        border-radius: 5px;
+        padding: 0.5rem;
+    }
+    & .password {
+        border-radius: 5px;
+        padding: 0.5rem;
+    }
+    & .confirm {
+        border-radius: 5px;
+        padding: 0.5rem;
+    }
+}
+.form-btn {
+    & a {
+        color: #fff;
+        text-decoration: none;
+        margin-left: 1rem;
+    }
+}
+.form-btn, .submit{
+    border-radius: 5px;
+    padding: 4px;
+    font-size: 14px;
+}
+.submit{
+    margin-left: 8px;
+}
